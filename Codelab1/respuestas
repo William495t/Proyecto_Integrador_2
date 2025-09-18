@@ -1,0 +1,22 @@
+1. ¿Qué librerías se usaron en el laboratorio para grabar y reconocer voz?
+2. ¿Por qué decidimos no usar PyAudio en esta práctica?
+3. ¿Qué rol cumple la función recognize_google en el código?
+4. ¿Qué ocurre si SpeechRecognition no entiende lo que dijiste?
+5. ¿Cómo se guardó temporalmente el archivo WAV en el código?
+6. ¿Qué diferencia hay entre voz_archivo.py y voz_comandos.py?
+7. Menciona un comando que implementaste y explica cómo funciona.
+8. ¿Qué posibles aplicaciones reales tiene un sistema de voz como este?
+9. ¿Cómo manejarías el error de conexión con el servicio de reconocimiento?
+10. ¿Qué mejoras propondrías para la próxima versión de este asistente de voz?
+_______________________________________________________________________________
+
+1. **sounddevice**, **scipy.io.wavfile** y **SpeechRecognition**.
+2. Porque **PyAudio** da problemas de instalación y compatibilidad en Windows.
+3. Envía el audio a Google y devuelve el texto reconocido.
+4. Lanza **UnknownValueError** y mostramos “No se entendió el audio”.
+5. Con **tempfile.mktemp** y luego se elimina al final.
+6. `voz_archivo.py` solo convierte voz a texto; `voz_comandos.py` además ejecuta acciones según palabras clave.
+7. Ejemplo: **"abrir google"**, que abre el navegador en Google.
+8. Control por voz en apps, asistentes virtuales, domótica, accesibilidad.
+9. Capturando **RequestError** y mostrando un mensaje al usuario.
+10. Escuchar en bucle, mejor TTS, más comandos, tolerancia a ruidos y trabajar offline.

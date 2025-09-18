@@ -1,0 +1,20 @@
+¿Cómo cambia la velocidad de detección entre imágenes y webcam?
+¿Qué limitaciones tiene YOLO-lite en objetos pequeños?
+¿Dónde aplicarías esta técnica en un proyecto IoT o web?
+-------------------------------000----------------------------000----------------------------000-----------------------
+---Velocidad imágenes vs webcam---
+
+Imágenes sueltas → se procesa una vez, más rápido y preciso.
+Webcam → procesar muchos frames, más latencia; suele bajarse resolución o saltar frames.
+
+---Limitaciones YOLO-lite en objetos pequeños---
+
+Menos capas y resolución → pierde detalles finos.
+Peor detección de objetos muy pequeños o densos.
+
+---Aplicaciones IoT/Web---
+
+Cámaras de seguridad en tiempo real.
+Conteo de personas o vehículos.
+Detección de objetos en fotos subidas a un sitio web.
+Integración con Raspberry Pi u otros dispositivos para análisis local y envío de alertas.

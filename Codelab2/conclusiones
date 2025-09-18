@@ -1,0 +1,3 @@
+Ventajas de MTCNN: precisión y keypoints útiles.
+Limitaciones: coste computacional, dependencia de TF.
+Próximo paso: video y alineación para normalizar rostros.
